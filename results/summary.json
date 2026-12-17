@@ -1,0 +1,14 @@
+{
+  "dataset_type": "synthetic demonstration data",
+  "raw_rows": 2406,
+  "duplicate_rows_removed": 6,
+  "invalid_rows_excluded": 4,
+  "clean_rows": 2396,
+  "total_net_sales": 92887.34,
+  "total_orders": 1798,
+  "average_order_value": 51.66,
+  "units_sold": 3739,
+  "discount_amount": 8731.18,
+  "unique_customers": 300,
+  "currency_note": "arbitrary synthetic currency units; no real currency is represented"
+}

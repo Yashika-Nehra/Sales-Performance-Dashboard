@@ -1,0 +1,13 @@
+product_id,product_name,category,net_sales,orders,units
+P010,Headphones,Electronics,11966.39,112,175
+P005,Wireless Mouse,Electronics,11447.97,262,407
+P006,USB-C Hub,Electronics,11223.68,157,255
+P002,Desk Lamp,Home,10028.5,173,277
+P009,Throw Blanket,Home,9075.78,122,177
+P004,Water Bottle,Accessories,8454.49,262,407
+P011,Travel Pouch,Accessories,6412.16,151,260
+P003,Canvas Tote,Accessories,5810.58,219,336
+P001,Everyday Mug,Home,5605.12,272,470
+P007,Notebook Set,Stationery,5424.03,240,379
+P012,Planner,Stationery,4820.15,169,267
+P008,Pen Pack,Stationery,2618.49,204,329

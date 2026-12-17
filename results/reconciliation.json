@@ -1,0 +1,22 @@
+{
+  "tolerance_pct": 0.1,
+  "totals": {
+    "transaction_total": 92887.34,
+    "monthly_aggregate_total": 92887.34,
+    "regional_aggregate_total": 92887.34,
+    "product_aggregate_total": 92887.34
+  },
+  "relative_error": {
+    "transaction_total": 0.0,
+    "monthly_aggregate_total": 0.0,
+    "regional_aggregate_total": 0.0,
+    "product_aggregate_total": 0.0
+  },
+  "passed": {
+    "transaction_total": true,
+    "monthly_aggregate_total": true,
+    "regional_aggregate_total": true,
+    "product_aggregate_total": true
+  },
+  "all_passed": true
+}
