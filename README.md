@@ -16,6 +16,9 @@ How do sales, orders, products and regions change over time, and which products 
 - sql/sales_dashboard.sql - Oracle table definition, validation queries, KPI views and analytical queries.
 - powerbi/PowerBI_Guide.md - model setup, DAX measures, visual layout and slicer guidance.
 - docs/data_dictionary.md - field definitions, assumptions and data-quality rules.
+- docs/Sales_Performance_Dashboard_Project_Report.pdf - project report with this repository link.
+- requirements.txt - Python dependencies.
+- .gitignore - generated environment and editor-file exclusions.
 - results/ - summary JSON, CSV aggregations and SVG charts.
 
 ## Quick start
